@@ -1,4 +1,4 @@
-![PSHubSpot: PowerShell module, complete HubSpot API coverage](docs/PSHubspotBanner.jpeg)
+![PSHubSpot: PowerShell module, complete HubSpot API coverage](https://raw.githubusercontent.com/insomniacc/PSHubspot/main/docs/PSHubspotBanner.jpeg)
 
 [![Release](https://github.com/insomniacc/PSHubspot/actions/workflows/release.yml/badge.svg)](https://github.com/insomniacc/PSHubspot/actions/workflows/release.yml)
 [![PSHubSpot](https://img.shields.io/powershellgallery/v/PSHubSpot.svg?style=flat-square&label=PowerShell%20Gallery)](https://www.powershellgallery.com/packages/PSHubSpot/)
