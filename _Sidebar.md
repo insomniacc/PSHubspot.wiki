@@ -19,6 +19,5 @@
 - [IP ranges](IP-ranges)
 - [Calling any API](Calling-any-API)
 - [Known limitations](Known-limitations)
-- [Function Documentation](Function-Documentation)
 
 **[Commands](Commands)**
